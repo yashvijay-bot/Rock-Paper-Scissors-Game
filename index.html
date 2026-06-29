@@ -7,16 +7,21 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <h1>Stone Paper Scissors game</h1>
     <section class="playBtn">
-        <button class="choices">ROCK</button>
-        <button class="choices">PAPER</button>
-        <button class="choices">SCISSORS</button>
+        <img class="choices" src="./images/rock.png" id="rock"></img>
+        <img class="choices" src="./images/paper.png" id="paper"></img>
+        <img class="choices" src="./images/scissors.png" id="scissors"></img>
     </section>
     <div class="score">
-        <p id="myScore">YOU</p>
-        <p id="cScore">COMPUTER</p>
+        <p id="myScore">0</p>
+        <p id="cScore">0</p>
     </div>
-        <button id="result">I win</button>
+    <div class="whoScore">
+        <p >YOU</p>
+        <p >COMPUTER</p>
+    </div>
+        <h2 id="result">START</h2>
     <script src="script.js"></script>
 </body>
 </html>
